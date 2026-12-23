@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AT1EmojiBattery</string>
+
+    <!-- Share app -->
+    <string name="txt_share_text">Check out this app: %1$s</string>
+    <string name="txt_share_chooser_title">Share via</string>
+
+    <!-- Welcome back -->
+    <string name="txt_welcome_back_title">Welcome back</string>
+    <string name="txt_welcome_back_continue">Continue</string>
+
+    <!-- No internet dialog -->
+    <string name="txt_no_internet_title">No internet</string>
+    <string name="txt_no_internet_message">Unable to load data. Please check your connection and try again.</string>
+    <string name="txt_no_internet_try_again">Try Again</string>
+    <string name="txt_no_internet_wifi_settings_missing">No app found to open Wi-Fi settings</string>
+    <string name="txt_no_internet_wifi_settings_error">An error occurred while opening Wi-Fi settings</string>
+</resources>
